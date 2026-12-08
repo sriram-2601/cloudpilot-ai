@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "cloudpilot-ai": {
+      "command": "python",
+      "args": [
+        "-m",
+        "cloudpilot_mcp.server",
+        "--transport",
+        "stdio"
+      ],
+      "env": {
+        "CLOUDPILOT_BACKEND_URL": "http://localhost:4000",
+        "CLOUDPILOT_STATE_FILE": "${USERPROFILE}/.cloudpilot/companion_state.json"
+      }
+    }
+  }
+}

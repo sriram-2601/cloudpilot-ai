@@ -1,0 +1,33 @@
+{
+  "name": "cloudpilot-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CloudPilot AI — Remote AI Agent Control, Cloud Desktop & Mobile Approval Platform",
+  "workspaces": [
+    "packages/*",
+    "apps/backend",
+    "apps/web"
+  ],
+  "scripts": {
+    "dev:backend": "npm --workspace=@cloudpilot/backend run dev",
+    "dev:web": "npm --workspace=@cloudpilot/web run dev",
+    "start:desktop": "node scripts/start-desktop-stack.mjs",
+    "build": "npm --workspace=@cloudpilot/shared run build && npm --workspace=@cloudpilot/backend run build && npm --workspace=@cloudpilot/web run build",
+    "build:shared": "npm --workspace=@cloudpilot/shared run build",
+    "build:backend": "npm --workspace=@cloudpilot/backend run build",
+    "build:web": "npm --workspace=@cloudpilot/web run build",
+    "prisma:generate": "npm --workspace=@cloudpilot/backend run prisma:generate",
+    "prisma:migrate": "npm --workspace=@cloudpilot/backend run prisma:migrate",
+    "test:backend": "npm --workspace=@cloudpilot/backend test",
+    "test:e2e": "node --test tests/e2e/*.test.mjs",
+    "test:security": "node --test tests/security/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.2",
+    "pg-gateway": "^0.3.0-beta.4",
+    "socket.io-client": "^4.8.4"
+  }
+}

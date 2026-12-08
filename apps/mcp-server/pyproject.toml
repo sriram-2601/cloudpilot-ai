@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cloudpilot-mcp"
+version = "1.0.0"
+description = "CloudPilot AI Model Context Protocol (MCP) server for Google Antigravity and compatible AI coding agents"
+requires-python = ">=3.10"
+dependencies = [
+  "mcp>=2.0.0",
+  "httpx>=0.28.0",
+  "pydantic>=2.10.0",
+  "uvicorn>=0.34.0",
+  "starlette>=0.45.0",
+]
+
+[project.scripts]
+cloudpilot-mcp = "cloudpilot_mcp.server:main"

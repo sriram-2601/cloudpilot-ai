@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+next-env.d.ts
+
+# Build outputs
+dist/
+build/
+.next/
+out/
+*.tsbuildinfo
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*.crt
+cloudpilot_companion_state.json
+apps/mcp-server/mcp_config.venv.json
+
+# Database & logs
+*.log
+*.sqlite
+*.db
+prisma/dev.db*
+.cloudpilot-data/
+
+# IDE & OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+coverage/
