@@ -6,7 +6,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": ".venv\\Scripts\\python.exe -m cloudpilot_mcp.pre_tool_hook",
+            "command": "\"<ABSOLUTE_PATH_TO_REPO>\\.venv\\Scripts\\python.exe\" -m cloudpilot_mcp.pre_tool_hook",
             "timeout": 320
           }
         ]

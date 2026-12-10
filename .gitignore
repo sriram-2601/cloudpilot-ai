@@ -24,6 +24,7 @@ out/
 *.crt
 cloudpilot_companion_state.json
 apps/mcp-server/mcp_config.venv.json
+.agents/hooks.json
 
 # Database & logs
 *.log
